@@ -1,0 +1,776 @@
+export const FALLBACK_IMAGE =
+  'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=85';
+
+export const DESTINATION_CATEGORIES = [
+  'All',
+  'Historical Places',
+  'Science Museums',
+  'Nature & Wildlife',
+  'Adventure Parks',
+  'Cultural Places',
+  'Educational Institutions',
+];
+
+export const destinations = [
+  {
+    id: 1,
+    name: 'Ramoji Film City',
+    city: 'Hyderabad',
+    state: 'Telangana',
+    category: 'Adventure Parks',
+    subCategory: 'Entertainment & Media',
+    duration: 'Full day (7–8 hrs)',
+    season: 'October – February',
+    openingHours: '9:00 AM – 5:30 PM (Daily)',
+    price: '₹700 – ₹1,200 / student',
+    distanceFromHyd: 38,
+    image:
+      'https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1200&q=85',
+    ],
+    description:
+      'A behind-the-scenes introduction to filmmaking, architectural sets, sound engineering, and creative media production.',
+    educationalImportance:
+      'Students learn how visual storytelling, acoustics, set architecture, animation, and studio engineering come together in large-scale creative productions.',
+    learningOutcomes: [
+      'Basics of cinema sound effects, lighting, and VFX demonstrations',
+      'Architectural replicas introducing Indian and global design eras',
+      'Eco-zone butterfly park & bird sanctuary conservation walk',
+    ],
+    facilities: [
+      'Dedicated School Bus Parking',
+      'Guided Vintage Studio Bus',
+      'Hygienic Food Courts & Water Stations',
+      'On-Campus First Aid Centre',
+      'Shaded Assembly & Rest Areas',
+    ],
+    mapQuery: 'Ramoji Film City, Hyderabad, Telangana',
+    nearbyIds: [2, 6],
+  },
+  {
+    id: 2,
+    name: 'Salar Jung Museum',
+    city: 'Hyderabad',
+    state: 'Telangana',
+    category: 'Historical Places',
+    subCategory: 'Museum & Heritage',
+    duration: '2–3 hours',
+    season: 'October – March',
+    openingHours: '10:00 AM – 5:00 PM (Closed Fridays)',
+    price: '₹50 – ₹150 / student',
+    distanceFromHyd: 8,
+    image:
+      'https://images.unsplash.com/photo-1566127444979-b3d2b654e3d7?auto=format&fit=crop&w=1200&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1566127444979-b3d2b654e3d7?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1554907984-15263bfd63bd?auto=format&fit=crop&w=1200&q=85',
+    ],
+    description:
+      'Explore rare sculptures, manuscripts, historical clocks, textiles, and global art collections across 38 curated galleries.',
+    educationalImportance:
+      'One of India’s premier national museums, connecting classroom history with real artefacts from Deccan, Mughal, European, and East Asian civilizations.',
+    learningOutcomes: [
+      'Understanding historical timelines through primary artefacts',
+      'Appreciation of sculpture, calligraphy, and mechanical horology',
+      'Deccan cultural synthesis and maritime trade heritage',
+    ],
+    facilities: [
+      'Student Group Ticket Counter',
+      'Drinking Water & Clean Washrooms',
+      'Wheelchair Accessible Galleries',
+      'Museum Audio Guides & Bookshop',
+      'Cloakroom & Security Desk',
+    ],
+    mapQuery: 'Salar Jung Museum, Hyderabad, Telangana',
+    nearbyIds: [6, 1],
+  },
+  {
+    id: 3,
+    name: 'Mysuru Palace',
+    city: 'Mysuru',
+    state: 'Karnataka',
+    category: 'Historical Places',
+    subCategory: 'History & Culture',
+    duration: '2–3 hours',
+    season: 'October – March',
+    openingHours: '10:00 AM – 5:30 PM (Daily)',
+    price: '₹100 – ₹300 / student',
+    distanceFromHyd: 710,
+    image:
+      'https://images.unsplash.com/photo-1600100397608-f010f423b971?auto=format&fit=crop&w=1200&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1600100397608-f010f423b971?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=85',
+    ],
+    description:
+      'Discover Indo-Saracenic royal architecture, stained-glass halls, murals, and the cultural legacy of the Wadiyar dynasty.',
+    educationalImportance:
+      'Offers students an immersive study of South Indian administrative history, palace engineering, traditional wood carving, and Mysuru painting traditions.',
+    learningOutcomes: [
+      'Indo-Saracenic architecture blending Hindu, Rajput, and Gothic styles',
+      'History of the Kingdom of Mysuru and civic planning',
+      'Conservation of royal paintings, weaponry, and ceremonial halls',
+    ],
+    facilities: [
+      'Designated Tourist Bus Parking',
+      'Guided Heritage Audio Tours',
+      'Drinking Water & Restrooms',
+      'Footwear Counters & Shaded Lawns',
+      'Evening Illumination Showcase',
+    ],
+    mapQuery: 'Mysore Palace, Mysuru, Karnataka',
+    nearbyIds: [7, 8],
+  },
+  {
+    id: 4,
+    name: 'Visakhapatnam Submarine Museum',
+    city: 'Visakhapatnam',
+    state: 'Andhra Pradesh',
+    category: 'Science Museums',
+    subCategory: 'Science & Technology',
+    duration: '1–2 hours',
+    season: 'October – March',
+    openingHours: '2:00 PM – 8:30 PM (Closed Mondays)',
+    price: '₹50 – ₹100 / student',
+    distanceFromHyd: 620,
+    image:
+      'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85',
+    ],
+    description:
+      'Step inside the decommissioned INS Kurusura to learn about naval engineering, buoyancy physics, and life aboard a submarine.',
+    educationalImportance:
+      'First submarine museum in South Asia, inspiring students in marine physics, sonar navigation, national defence history, and teamwork under extreme conditions.',
+    learningOutcomes: [
+      'Principles of buoyancy, ballast tanks, and underwater pressure',
+      'Sonar, radar, and periscope optical engineering',
+      'Indian Navy maritime heritage along the Eastern Coast',
+    ],
+    facilities: [
+      'Guided Naval Veteran Briefings',
+      'Beachfront Bus Drop-off Bay',
+      'Nearby TU-142 Aircraft Museum',
+      'Student Concession Tickets',
+      'Restrooms & Refreshment Stalls',
+    ],
+    mapQuery: 'INS Kurusura Submarine Museum, Visakhapatnam, Andhra Pradesh',
+    nearbyIds: [10, 6],
+  },
+  {
+    id: 5,
+    name: 'Hampi Heritage Site',
+    city: 'Vijayanagara',
+    state: 'Karnataka',
+    category: 'Historical Places',
+    subCategory: 'History & Heritage',
+    duration: '1–2 days',
+    season: 'November – February',
+    openingHours: '6:00 AM – 6:00 PM (Monuments)',
+    price: '₹40 – ₹500 / student',
+    distanceFromHyd: 375,
+    image:
+      'https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?auto=format&fit=crop&w=1200&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=85',
+    ],
+    description:
+      'A UNESCO World Heritage open-air museum showcasing the grand Vijayanagara Empire through stone chariots, markets, and aqueducts.',
+    educationalImportance:
+      'Brings medieval South Indian history, ancient hydraulic engineering, acoustic stone pillars, and granite geology directly to life.',
+    learningOutcomes: [
+      'Urban water management and ancient stone aqueduct networks',
+      'Vijayanagara temple architecture and musical granite pillars',
+      'UNESCO heritage preservation and archaeological ethics',
+    ],
+    facilities: [
+      'Electric Buggy Shuttles at Vittala Complex',
+      'ASI Licensed Student Guides',
+      'Archaeological Museum Access',
+      'Group Parking & Picnic Pavilions',
+      'Drinking Water Points',
+    ],
+    mapQuery: 'Hampi UNESCO World Heritage Site, Karnataka',
+    nearbyIds: [3, 8],
+  },
+  {
+    id: 6,
+    name: 'Birla Science Museum & Planetarium',
+    city: 'Hyderabad',
+    state: 'Telangana',
+    category: 'Science Museums',
+    subCategory: 'Science & Technology',
+    duration: '2–4 hours',
+    season: 'Year-round',
+    openingHours: '10:30 AM – 8:00 PM (Daily)',
+    price: '₹100 – ₹250 / student',
+    distanceFromHyd: 5,
+    image:
+      'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=85',
+    ],
+    description:
+      'Interactive physics galleries, full-dome astronomy planetarium shows, Dinosaurium fossil hall, and ISRO space exhibit.',
+    educationalImportance:
+      'Aligns seamlessly with middle and high school STEM curricula covering astronomy, optics, paleontology, and Indian space missions.',
+    learningOutcomes: [
+      'Solar system mechanics & constellation navigation in the planetarium',
+      'Hands-on experiments in electromagnetism, optics, and mechanics',
+      'Real 160-million-year-old Kotasaurus dinosaur fossil specimen',
+    ],
+    facilities: [
+      'Multi-Language Planetarium Shows',
+      'School Group Booking Desk',
+      'Air-Conditioned Exhibit Halls',
+      'Bus Parking on Naubat Pahad',
+      'Clean Restrooms & Snack Counter',
+    ],
+    mapQuery: 'B.M. Birla Science Museum, Hyderabad, Telangana',
+    nearbyIds: [2, 1],
+  },
+  {
+    id: 7,
+    name: 'Bannerghatta Biological Park',
+    city: 'Bengaluru',
+    state: 'Karnataka',
+    category: 'Nature & Wildlife',
+    subCategory: 'Ecology & Conservation',
+    duration: '4–5 hours',
+    season: 'September – March',
+    openingHours: '9:30 AM – 5:00 PM (Closed Tuesdays)',
+    price: '₹150 – ₹450 / student',
+    distanceFromHyd: 590,
+    image:
+      'https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=1200&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=85',
+    ],
+    description:
+      'Explore India’s first enclosed butterfly conservatory, guided wildlife safari, rescue centre, and biodiversity trails.',
+    educationalImportance:
+      'Teaches ecology, wildlife rehabilitation, food chains, and biodiversity conservation through safe, structured park safaris.',
+    learningOutcomes: [
+      'Native Indian wildlife habitats and endangered species protection',
+      'Butterfly lifecycle observatory and pollinator ecosystems',
+      'Responsible eco-tourism and forest conservation practices',
+    ],
+    facilities: [
+      'Protected Safari Buses for School Groups',
+      'Butterfly Park Education Theatre',
+      'Dedicated School Picnic Zones',
+      'Drinking Water & Restrooms',
+      'First Aid & Park Ranger Support',
+    ],
+    mapQuery: 'Bannerghatta Biological Park, Bengaluru, Karnataka',
+    nearbyIds: [8, 3],
+  },
+  {
+    id: 8,
+    name: 'Visvesvaraya Science Museum',
+    city: 'Bengaluru',
+    state: 'Karnataka',
+    category: 'Science Museums',
+    subCategory: 'Engineering & Innovation',
+    duration: '3–4 hours',
+    season: 'Year-round',
+    openingHours: '9:30 AM – 6:00 PM (Daily)',
+    price: '₹60 – ₹150 / student',
+    distanceFromHyd: 570,
+    image:
+      'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=85',
+    ],
+    description:
+      'Hands-on engineering halls featuring Wright Brothers aircraft replica, biotechnology, robotics, and live science demonstrations.',
+    educationalImportance:
+      'Built in honour of Bharat Ratna Sir M. Visvesvaraya, turning textbook engineering, space tech, and electricity into interactive experiments.',
+    learningOutcomes: [
+      'Aerodynamics, engine mechanics, and electronics tinkering',
+      'Live liquid nitrogen and high-voltage science demonstrations',
+      'Biotechnology and sustainable energy models',
+    ],
+    facilities: [
+      'Special School Group Concessions',
+      '3D Science Theatre & Taramandal',
+      'Cubbon Park Adjacent Rest Area',
+      'Wheelchair & Ramp Access',
+      'Cafeteria & Filtered Water',
+    ],
+    mapQuery: 'Visvesvaraya Industrial and Technological Museum, Bengaluru',
+    nearbyIds: [7, 3],
+  },
+  {
+    id: 9,
+    name: 'DakshinaChitra Heritage Village',
+    city: 'Chennai',
+    state: 'Tamil Nadu',
+    category: 'Cultural Places',
+    subCategory: 'South Indian Arts & Crafts',
+    duration: '3–4 hours',
+    season: 'November – February',
+    openingHours: '10:00 AM – 6:00 PM (Closed Tuesdays)',
+    price: '₹100 – ₹250 / student',
+    distanceFromHyd: 645,
+    image:
+      'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1600100397608-f010f423b971?auto=format&fit=crop&w=1200&q=85',
+    ],
+    description:
+      'A living-history museum showcasing 18 authentic heritage homes, pottery workshops, folk performances, and weaving across South India.',
+    educationalImportance:
+      'Connects students with vernacular architecture, traditional sustainability, and regional crafts from Tamil Nadu, Kerala, Karnataka, Telangana, and Andhra Pradesh.',
+    learningOutcomes: [
+      'Climate-responsive traditional architecture across South Indian states',
+      'Hands-on pottery, block printing, and handloom demonstrations',
+      'Living folk music, puppetry, and regional heritage preservation',
+    ],
+    facilities: [
+      'Interactive Student Craft Workshops',
+      'Spacious Bus Parking on ECR',
+      'Open-Air Amphitheatre & Lawns',
+      'Hygienic Dining Pavilion',
+      'Trained Cultural Docents',
+    ],
+    mapQuery: 'DakshinaChitra Heritage Museum, Chennai, Tamil Nadu',
+    nearbyIds: [10, 7],
+  },
+  {
+    id: 10,
+    name: 'ISRO Space Exhibition — Sriharikota',
+    city: 'Tirupati District',
+    state: 'Andhra Pradesh',
+    category: 'Educational Institutions',
+    subCategory: 'Space & Aerospace Learning',
+    duration: '3–4 hours',
+    season: 'October – March',
+    openingHours: '10:00 AM – 5:00 PM (Prior school registration)',
+    price: 'Free / Nominal Registration',
+    distanceFromHyd: 560,
+    image:
+      'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=85',
+    gallery: [
+      'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=85',
+    ],
+    description:
+      'Visit India’s premier spaceport museum at Satish Dhawan Space Centre featuring rocket models, launch history, and mission exhibits.',
+    educationalImportance:
+      'Sparks lifelong passion for aerospace engineering, orbital physics, satellite communication, and India’s Chandrayaan and Gaganyaan milestones.',
+    learningOutcomes: [
+      'Evolution of SLV, PSLV, GSLV, and LVM3 launch vehicles',
+      'How satellites support weather forecasting and agriculture',
+      'Career pathways in space science and aerospace engineering',
+    ],
+    facilities: [
+      'Guided Space Science Museum Tour',
+      'Launch View Gallery (On Launch Days)',
+      'Structured School Security & Escort',
+      'Dedicated Visitor Bus Parking',
+      'Audio-Visual Mission Auditorium',
+    ],
+    mapQuery: 'Satish Dhawan Space Centre Space Museum, Sriharikota',
+    nearbyIds: [9, 4],
+  },
+];
+
+export const providers = [
+  {
+    id: 1,
+    name: 'Deccan Student Travels',
+    type: 'Transport',
+    subType: 'Bus',
+    city: 'Hyderabad',
+    state: 'Telangana',
+    seating: '40–50 Seater School & Tourist Buses',
+    facilities: ['GPS Tracking', 'First-Aid Kit', 'Speed Governor', 'Verified Drivers'],
+    detail: 'School buses · Mini buses · 17–50 seats with GPS & student safety compliance.',
+    price: 'From ₹22/km',
+    phone: '919876543210',
+    verified: true,
+    image:
+      'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 2,
+    name: 'South Star Coaches',
+    type: 'Transport',
+    subType: 'Mini Bus',
+    city: 'Bengaluru',
+    state: 'Karnataka',
+    seating: '25–35 Seater AC & Non-AC Mini Buses',
+    facilities: ['Push-back Seats', 'PA Mic System', 'First-Aid Box', 'Clean Interiors'],
+    detail: 'AC and non-AC mini buses ideal for inter-state Karnataka & Tamil Nadu tours.',
+    price: 'Request a quote',
+    phone: '919876543211',
+    verified: true,
+    image:
+      'https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 7,
+    name: 'Malabar Campus Cruisers',
+    type: 'Transport',
+    subType: 'Tempo Traveller',
+    city: 'Kochi',
+    state: 'Kerala',
+    seating: '12–17 Seater Tempo Travellers & Vans',
+    facilities: ['AC Cabin', 'Luggage Carrier', 'Hill-Route Drivers', 'First-Aid Kit'],
+    detail: 'Compact Tempo Travellers & school vans for small study groups and faculty trips.',
+    price: 'From ₹18/km',
+    phone: '919876543216',
+    verified: true,
+    image:
+      'https://images.unsplash.com/photo-1532939163844-547f958e91b4?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 8,
+    name: 'Coromandel Scholar Vans',
+    type: 'Transport',
+    subType: 'Van',
+    city: 'Chennai',
+    state: 'Tamil Nadu',
+    seating: '12–15 Seater Student Vans',
+    facilities: ['Seatbelts on All Seats', 'GPS Live Share', 'Fire Extinguisher'],
+    detail: 'Reliable city-circuit vans tailored for science museum and local heritage visits.',
+    price: 'From ₹2,800/day',
+    phone: '919876543217',
+    verified: true,
+    image:
+      'https://images.unsplash.com/photo-1557223562-6c77ef16210f?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 3,
+    name: 'NutriBite Foods',
+    type: 'Food & Snacks',
+    subType: 'Healthy Snack Brands',
+    city: 'Hyderabad',
+    state: 'Telangana',
+    dietary: ['100% Vegetarian', 'High Protein', 'No Artificial Colours'],
+    facilities: ['Sealed Snack Boxes', 'Millet & Roasted Bites', 'Fruit Packs'],
+    detail: 'Packed healthy protein snacks, millet bars, fresh fruit boxes, and energy bites for travel.',
+    price: 'From ₹45/student',
+    phone: '919876543212',
+    verified: true,
+    image:
+      'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 4,
+    name: 'Healthy Trails Catering',
+    type: 'Food & Snacks',
+    subType: 'Catering Providers',
+    city: 'Chennai',
+    state: 'Tamil Nadu',
+    dietary: ['Pure Veg', 'Jain Option', 'Hygienic Kitchen'],
+    facilities: ['Hot Breakfast', 'Balanced Lunch Packs', '20L Water Dispensers'],
+    detail: 'Freshly prepared South Indian breakfast, balanced lunch boxes, and safe drinking water.',
+    price: 'From ₹140/student',
+    phone: '919876543213',
+    verified: false,
+    image:
+      'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 9,
+    name: 'GreenBasket School Suppliers',
+    type: 'Food & Snacks',
+    subType: 'Food Suppliers',
+    city: 'Bengaluru',
+    state: 'Karnataka',
+    dietary: ['Nut-Free Options', 'FSSAI Compliant', 'Fresh Produce'],
+    facilities: ['Bulk Fruit Kits', 'Electrolyte Drinks', 'Eco-Friendly Packaging'],
+    detail: 'Wholesale travel nutrition kits, seasonal fruit cups, and hydration packs for school buses.',
+    price: 'From ₹60/student',
+    phone: '919876543218',
+    verified: true,
+    image:
+      'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 5,
+    name: 'Heritage Walk Guides',
+    type: 'Tour Guide',
+    subType: 'History & Heritage',
+    city: 'Mysuru',
+    state: 'Karnataka',
+    languages: ['English', 'Kannada', 'Hindi'],
+    experience: '9+ years',
+    specialization: 'Royal Architecture & Vijayanagara History',
+    detail: 'Story-driven historical tours designed specifically to keep Grades 5–12 engaged.',
+    price: 'From ₹1,500/group',
+    phone: '919876543214',
+    verified: true,
+    image:
+      'https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 6,
+    name: 'Young Explorers Guides',
+    type: 'Tour Guide',
+    subType: 'Science & STEM',
+    city: 'Hyderabad',
+    state: 'Telangana',
+    languages: ['English', 'Telugu', 'Hindi'],
+    experience: '7+ years',
+    specialization: 'Planetarium, Museums & Activity Quizzes',
+    detail: 'Student-friendly science educators offering interactive worksheets and museum briefings.',
+    price: 'From ₹1,200/group',
+    phone: '919876543215',
+    verified: true,
+    image:
+      'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 10,
+    name: 'Deccan Eco-Naturalists',
+    type: 'Tour Guide',
+    subType: 'Nature & Wildlife',
+    city: 'Bengaluru',
+    state: 'Karnataka',
+    languages: ['English', 'Tamil', 'Kannada'],
+    experience: '11+ years',
+    specialization: 'Wildlife Conservation & Birding Trails',
+    detail: 'Certified field naturalists leading safe biodiversity walks and eco-club expeditions.',
+    price: 'From ₹1,800/group',
+    phone: '919876543219',
+    verified: true,
+    image:
+      'https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&w=900&q=80',
+  },
+];
+
+export const events = [
+  {
+    id: 1,
+    title: 'National Science Day Interactive Expo',
+    place: 'Science Centres across Hyderabad & Bengaluru',
+    date: 'February – March',
+    type: 'Science',
+    tag: 'STEM Spotlight',
+    description:
+      'Hands-on robotics showcases, live physics demonstrations, astronomy talks, and inter-school innovation exhibits.',
+    image:
+      'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 2,
+    title: 'South India Heritage Awareness Walks',
+    place: 'Hyderabad, Mysuru & Hampi',
+    date: 'Selected Weekends (Nov – Feb)',
+    type: 'Heritage',
+    tag: 'Guided Walk',
+    description:
+      'Curated morning monument walks led by historians with student sketchbooks and heritage quiz trails.',
+    image:
+      'https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 3,
+    title: 'Young Naturalists Wildlife Learning Camps',
+    place: 'Bannerghatta & Regional Eco Parks',
+    date: 'School Holidays & Winter Breaks',
+    type: 'Nature',
+    tag: 'Eco Camp',
+    description:
+      'Day-long biodiversity workshops introducing students to butterfly habitats, native flora, and forest conservation.',
+    image:
+      'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80',
+  },
+];
+
+export const offers = [
+  {
+    id: 1,
+    title: 'School Fleet Group Transport Package',
+    badge: 'Up to 15% Group Value',
+    detail:
+      'Enquire with participating bus & mini-bus partners for multi-bus school concessions on weekday educational trips.',
+    tag: 'Transport',
+    location: 'Hyderabad, Bengaluru & Chennai',
+    image:
+      'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 2,
+    title: 'Educational Group Entry Guidance',
+    badge: 'Student Concessions',
+    detail:
+      'Check official institutional letter requirements to unlock student ticket rates at museums, planetariums, and heritage sites.',
+    tag: 'Destinations',
+    location: 'Across South India',
+    image:
+      'https://images.unsplash.com/photo-1566127444979-b3d2b654e3d7?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 3,
+    title: 'Healthy Snack + Hydration Class Bundle',
+    badge: 'Combo Enquiry',
+    detail:
+      'Request customised high-protein snack packs, fresh fruit boxes, and safe drinking water bundles for 40+ students.',
+    tag: 'Food & Snacks',
+    location: 'Telangana, Karnataka & Tamil Nadu',
+    image:
+      'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80',
+  },
+];
+
+export const tripPresets = [
+  {
+    id: 'one-day',
+    label: 'One-Day Trip',
+    days: 1,
+    title: 'Hyderabad Science & Heritage Circuit',
+    start: 'Hyderabad',
+    destinationIds: [6, 2],
+    distanceKm: 42,
+    travelTime: '1 hr 40 mins driving',
+    budgetPerStudent: 680,
+    highlights: ['Birla Science Planetarium Show', 'Salar Jung Museum Guided Tour', 'Healthy Protein Snack Box'],
+    itinerary: [
+      {
+        day: 'Day 1',
+        title: 'STEM Discovery & World Heritage',
+        stops: [
+          '08:30 AM — School Departure & Headcount',
+          '09:30 AM — Birla Science Museum & Planetarium',
+          '01:00 PM — Hygienic Lunch & Fruit Break',
+          '02:15 PM — Salar Jung Museum Curated Walk',
+          '05:30 PM — Safe Return to School Campus',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'two-day',
+    label: 'Two-Day Trip',
+    days: 2,
+    title: 'Bengaluru STEM & Mysuru Royal Tour',
+    start: 'Bengaluru',
+    destinationIds: [8, 7, 3],
+    distanceKm: 310,
+    travelTime: '6 hrs total across 2 days',
+    budgetPerStudent: 2150,
+    highlights: ['Visvesvaraya Robotics & Tech Hall', 'Bannerghatta Butterfly Park', 'Mysuru Palace Heritage Walk'],
+    itinerary: [
+      {
+        day: 'Day 1',
+        title: 'Science & Wildlife in Bengaluru',
+        stops: [
+          '09:30 AM — Visvesvaraya Industrial & Tech Museum',
+          '02:00 PM — Bannerghatta Biological Park Safari',
+          '06:30 PM — Student-Safe Hostel Check-in & Quiz',
+        ],
+      },
+      {
+        day: 'Day 2',
+        title: 'Royal Architecture of Mysuru',
+        stops: [
+          '07:30 AM — Scenic Drive to Mysuru',
+          '10:30 AM — Mysuru Palace Guided Historical Walk',
+          '04:30 PM — Return Journey & Evening Snacks',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'three-day',
+    label: 'Three-Day Trip',
+    days: 3,
+    title: 'Hampi UNESCO & Deccan History Trail',
+    start: 'Hyderabad',
+    destinationIds: [5, 2, 6],
+    distanceKm: 760,
+    travelTime: '13 hrs round-trip',
+    budgetPerStudent: 3450,
+    highlights: ['Vittala Temple Stone Chariot', 'Ancient Water Aqueduct Study', 'ASI Certified Heritage Guide'],
+    itinerary: [
+      {
+        day: 'Day 1',
+        title: 'Journey to Vijayanagara & Sacred Centre',
+        stops: [
+          '06:00 AM — Early Bus Departure with Breakfast Packs',
+          '01:30 PM — Arrival, Lunch & Orientation',
+          '03:30 PM — Virupaksha Temple & Hemakuta Sunset Walk',
+        ],
+      },
+      {
+        day: 'Day 2',
+        title: 'Royal Enclosure & Vittala Complex',
+        stops: [
+          '08:30 AM — Stone Chariot & Musical Pillars Study',
+          '02:00 PM — Lotus Mahal, Elephant Stables & ASI Museum',
+          '06:30 PM — Group Reflection & Heritage Quiz',
+        ],
+      },
+      {
+        day: 'Day 3',
+        title: 'Return & Wrap-Up Activities',
+        stops: [
+          '08:30 AM — Breakfast & Headcount Check',
+          '09:30 AM — Return Journey with Planned Rest Stops',
+          '05:30 PM — Campus Arrival',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'one-week',
+    label: 'One-Week Tour',
+    days: 7,
+    title: 'Grand South India STEM & Culture Expedition',
+    start: 'Hyderabad',
+    destinationIds: [10, 9, 8, 3],
+    distanceKm: 1680,
+    travelTime: 'Multi-city luxury school coach',
+    budgetPerStudent: 6900,
+    highlights: ['ISRO Sriharikota Space Museum', 'DakshinaChitra Craft Workshop', 'Bengaluru Tech & Mysuru Palace'],
+    itinerary: [
+      {
+        day: 'Days 1–2',
+        title: 'Space Science & East Coast Culture',
+        stops: ['ISRO Space Exhibition at Sriharikota', 'Chennai DakshinaChitra Living Heritage & Pottery'],
+      },
+      {
+        day: 'Days 3–5',
+        title: 'Innovation, Wildlife & Royal Heritage',
+        stops: ['Visvesvaraya Science Museum, Bengaluru', 'Bannerghatta Biological Park', 'Mysuru Palace Architecture Study'],
+      },
+      {
+        day: 'Days 6–7',
+        title: 'Student Presentations & Safe Return',
+        stops: ['Interactive Travel Journal Review', 'Safe Overnight Coach Return to Campus'],
+      },
+    ],
+  },
+];
+
+export const SAFETY_CHECKLIST_ITEMS = [
+  'Collect parent or guardian written consent and student medical/allergy details securely.',
+  'Verify bus/van permits, fitness certificate, insurance, GPS tracking, and driver credentials.',
+  'Assign teacher-to-student supervision ratios (1:12 recommended) and headcount checkpoints.',
+  'Share day-wise itinerary, venue contacts, and emergency phone numbers with school admin & parents.',
+  'Check seasonal weather, local advisories, footwear requirements, and venue entry rules.',
+  'Arrange safe drinking water, hygienic protein snacks, allergy-safe meals, and regular rest stops.',
+  'Pack a stocked first-aid kit, student ID badges, and clear protocol for delays or separation.',
+];
