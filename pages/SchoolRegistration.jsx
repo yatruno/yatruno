@@ -55,36 +55,53 @@ export default function SchoolRegistration() {
   const [designation, setDesignation] = useState('');
   const [status, setStatus] = useState('idle');
 
+  const responseTimeoutRef = useRef(null);
+
   useEffect(() => {
     const handleSheetResponse = (event) => {
-      if (event.source !== iframeRef.current?.contentWindow) return;
       if (event.data?.type !== 'yatruno-school-registration') return;
 
-      if (event.data.status === 'success') {
-        formRef.current?.reset();
-        setBoard('');
-        setDesignation('');
-        setStatus('success');
-      } else {
-        setStatus('error');
-      }
-    };
+    clearTimeout(responseTimeoutRef.current);
 
-    window.addEventListener('message', handleSheetResponse);
-    return () => window.removeEventListener('message', handleSheetResponse);
-  }, []);
-
-  const handleSubmit = (event) => {
-    event.preventDefault();
-
-    if (!SHEETS_WEB_APP_URL) {
-      setStatus('not-configured');
-      return;
+    if (event.data.status === 'success') {
+      formRef.current?.reset();
+      setBoard('');
+      setDesignation('');
+      setStatus('success');
+    } else {
+      setStatus('error');
     }
-
-    setStatus('submitting');
-    formRef.current?.submit();
   };
+
+  window.addEventListener('message', handleSheetResponse);
+
+  return () => {
+    window.removeEventListener('message', handleSheetResponse);
+    clearTimeout(responseTimeoutRef.current);
+  };
+}, []);
+
+
+  
+const handleSubmit = (event) => {
+  event.preventDefault();
+
+  if (!SHEETS_WEB_APP_URL) {
+    setStatus('not-configured');
+    return;
+  }
+
+  if (status === 'submitting') return;
+
+  setStatus('submitting');
+
+  responseTimeoutRef.current = setTimeout(() => {
+    setStatus('error');
+  }, 20000);
+
+  formRef.current?.submit();
+};
+
 
   return (
     <PageTransition>
