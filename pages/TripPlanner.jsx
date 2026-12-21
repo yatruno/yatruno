@@ -129,7 +129,7 @@ export default function TripPlanner() {
     .map((g) => `Day ${g.day}: ${g.stops.map((s) => s.name).join(' + ')}`)
     .join(' | ');
 
-  const message = `Hello School Yatra, please help us plan an educational school trip.\nStarting City: ${start}\nDuration: ${days} day(s)\nGroup: ${students} students, ${teachers} teachers\nItinerary: ${
+  const message = `Hello yatruno, please help us plan an educational school trip.\nStarting City: ${start}\nDuration: ${days} day(s)\nGroup: ${students} students, ${teachers} teachers\nItinerary: ${
     itinerarySummaryText || 'To be decided'
   }\nEstimated Total Budget: ₹${total.toLocaleString('en-IN')} (Approx. ₹${perStudent.toLocaleString(
     'en-IN'

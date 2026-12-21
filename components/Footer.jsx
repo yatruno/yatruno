@@ -96,7 +96,7 @@ export default function Footer() {
 
             <span>
               <Mail size={14} />
-              hello@schoolyatra.in
+              yatruno.com@gmail.com
             </span>
 
           </div>
@@ -122,7 +122,7 @@ export default function Footer() {
       <div className="container footer-bottom">
 
         <span>
-          © {new Date().getFullYear()} School Yatra. All rights reserved.
+          © {new Date().getFullYear()} yatruno. All rights reserved.
         </span>
 
         <div className="footer-legal">

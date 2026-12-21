@@ -21,7 +21,7 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    const text = `Hello School Yatra,\nName: ${name || 'School Coordinator'}\nSchool / Organisation: ${
+    const text = `Hello yatruno,\nName: ${name || 'School Coordinator'}\nSchool / Organisation: ${
       school || 'Not specified'
     }\nCity: ${city}\nEnquiry Topic: ${topic}\nDetails: ${notes || 'Please share more information.'}`;
     window.open(
@@ -36,7 +36,7 @@ export default function Contact() {
       <section className="page-intro">
         <div className="container">
           <span className="eyebrow">GET IN TOUCH</span>
-          <h1>Contact School Yatra</h1>
+          <h1>Contact yatruno</h1>
           <p>
             Planning an upcoming excursion or want to list your transport, catering, or
             guide service? Reach out directly on WhatsApp or email.
@@ -122,7 +122,7 @@ export default function Contact() {
               <Mail size={18} />
               <div>
                 <strong>Email</strong>
-                <span>hello@schoolyatra.in</span>
+                <span>yatruno.com@gmail.com</span>
               </div>
             </div>
             <div className="contact-item">
@@ -164,7 +164,7 @@ export default function Contact() {
               <h3>Privacy Policy</h3>
             </div>
             <p>
-              School Yatra operates as an educational travel discovery and planning
+              yatruno operates as an educational travel discovery and planning
               interface. Details entered in our Trip Planner or Contact form are used
               locally in your browser to compose your WhatsApp message and are not sold to
               third parties. Schools should share student personal data only through their

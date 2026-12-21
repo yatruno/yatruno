@@ -2,7 +2,7 @@ import { MessageCircle } from 'lucide-react';
 
 export default function WhatsAppButton({
   phone = '+916281570955',
-  message = 'Hello School Yatra, I would like to enquire about school trip services.',
+  message = 'Hello yatruno, I would like to enquire about school trip services.',
   label = 'Enquire on WhatsApp',
   className = '',
   variant = 'green',

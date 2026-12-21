@@ -180,7 +180,7 @@ export function ProviderCard({ item }) {
           </div>
           <WhatsAppButton
             phone={item.phone}
-            message={`Hello ${item.name}, I found your listing on School Yatra. Please share details and a quotation for our school trip.`}
+            message={`Hello ${item.name}, I found your listing on yatruno. Please share details and a quotation for our school trip.`}
             label="WhatsApp"
           />
         </div>

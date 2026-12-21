@@ -620,7 +620,7 @@ export default function Home() {
                     <h3>{offer.title}</h3>
                     <p>{offer.detail}</p>
                     <WhatsAppButton
-                      message={`Hello School Yatra, I would like to enquire about the offer: ${offer.title}.`}
+                      message={`Hello yatruno, I would like to enquire about the offer: ${offer.title}.`}
                       label="Enquire on WhatsApp"
                       className="full-width"
                     />
@@ -653,7 +653,7 @@ export default function Home() {
                     <h3>{ev.title}</h3>
                     <p>{ev.description}</p>
                     <WhatsAppButton
-                      message={`Hello School Yatra, please share registration and schedule details for ${ev.title}.`}
+                      message={`Hello yatruno, please share registration and schedule details for ${ev.title}.`}
                       label="Enquire on WhatsApp"
                       className="full-width"
                     />
@@ -665,13 +665,13 @@ export default function Home() {
         </div>
       </section>
 
-      {/* WHY SCHOOL YATRA */}
+      {/* WHY yatruno */}
       <section className="section section-tinted">
         <div className="container">
           <Reveal>
             <div className="section-heading centered">
               <span className="eyebrow">BUILT FOR MODERN SCHOOLS</span>
-              <h2>Why Schools Choose School Yatra</h2>
+              <h2>Why Schools Choose yatruno</h2>
               <p>
                 We bring structure, safety, and transparent budgeting to every stage of
                 educational travel across South India.
@@ -715,7 +715,7 @@ export default function Home() {
                 <WhatsAppButton
                   label="Talk on WhatsApp"
                   variant="light"
-                  message="Hello School Yatra, our school is planning an upcoming educational trip. Please help us get started."
+                  message="Hello yatruno, our school is planning an upcoming educational trip. Please help us get started."
                 />
               </div>
             </div>

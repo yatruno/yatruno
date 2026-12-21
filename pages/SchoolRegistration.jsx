@@ -321,7 +321,7 @@ const handleSubmit = (event) => {
 
             <div className="sr-contact-note">
               <div><Mail size={17} /><span>School registration support</span></div>
-              <a href="mailto:hello@schoolyatra.in">hello@schoolyatra.in</a>
+              <a href="mailto:yatruno.com@gmail.com">yatruno.com@gmail.com</a>
               <div className="sr-contact-region"><MapPin size={15} /> South India</div>
               <div className="sr-contact-region"><Phone size={15} /> Contact details can be confirmed by email.</div>
             </div>

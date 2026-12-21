@@ -191,7 +191,7 @@ export default function DestinationDetail() {
             <span className="eyebrow">SCHOOL GROUP ENQUIRY</span>
             <h3>Plan a Visit to {dest.name}</h3>
             <p>
-              Add this destination to your day-wise itinerary or message School Yatra on
+              Add this destination to your day-wise itinerary or message yatruno on
               WhatsApp for transport, meals, and guide suggestions.
             </p>
             <div className="enquiry-price-row">
@@ -207,7 +207,7 @@ export default function DestinationDetail() {
               </Link>
               <WhatsAppButton
                 className="full-width"
-                message={`Hello School Yatra, our school would like to plan an educational visit to ${dest.name} (${dest.city}). Please share transport, food, and guide details.`}
+                message={`Hello yatruno, our school would like to plan an educational visit to ${dest.name} (${dest.city}). Please share transport, food, and guide details.`}
                 label="Enquire on WhatsApp"
               />
             </div>
