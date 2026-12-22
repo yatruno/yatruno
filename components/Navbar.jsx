@@ -12,6 +12,7 @@ const navLinks = [
   ['Tour Guides', '/guides'],
   ['Events', '/events'],
   ['Offers', '/offers'],
+  ['School Registration', '/school-registration'],
   ['Contact Us', '/contact'],
 ];
 
@@ -24,7 +25,9 @@ export default function Navbar() {
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 36);
     onScroll();
+
     window.addEventListener('scroll', onScroll, { passive: true });
+
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
@@ -34,6 +37,7 @@ export default function Navbar() {
 
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : '';
+
     return () => {
       document.body.style.overflow = '';
     };
@@ -43,23 +47,22 @@ export default function Navbar() {
 
   return (
     <header
-      className={`site-header ${transparentMode ? 'header-transparent' : 'header-solid'} ${
-        scrolled ? 'header-scrolled' : ''
-      }`}
+      className={`site-header ${
+        transparentMode ? 'header-transparent' : 'header-solid'
+      } ${scrolled ? 'header-scrolled' : ''}`}
     >
       <div className="container nav-wrap">
 
         {/* Yatruno Logo */}
-        
-          <Link to="/" className="brand" onClick={() => setOpen(false)}>
-            <img
-              src="/Yatruno.png"
-              alt="Yatruno Logo"
-              className="brand-logo"
-            />
-          </Link>
+        <Link to="/" className="brand" onClick={() => setOpen(false)}>
+          <img
+            src="/Yatruno.png"
+            alt="Yatruno Logo"
+            className="brand-logo"
+          />
+        </Link>
 
-
+        {/* Desktop Navigation */}
         <nav className="nav-desktop" aria-label="Primary Navigation">
           {navLinks.map(([label, path]) => (
             <NavLink
@@ -79,6 +82,7 @@ export default function Navbar() {
           </Link>
         </nav>
 
+        {/* Mobile Menu Button */}
         <button
           className="menu-toggle"
           onClick={() => setOpen((v) => !v)}
@@ -89,6 +93,7 @@ export default function Navbar() {
         </button>
       </div>
 
+      {/* Mobile Navigation */}
       <AnimatePresence>
         {open && (
           <>
@@ -125,16 +130,6 @@ export default function Navbar() {
                     {label}
                   </NavLink>
                 ))}
-
-                <NavLink
-                  to="/schools"
-                  onClick={() => setOpen(false)}
-                  className={({ isActive }) =>
-                    isActive ? 'mobile-link active' : 'mobile-link'
-                  }
-                >
-                  School Directory
-                </NavLink>
 
                 <NavLink
                   to="/safety"
