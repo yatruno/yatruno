@@ -66,7 +66,7 @@ export default function Footer() {
 
           <Link to="/guides">Tour Guides</Link>
 
-          <Link to="/schools">School Directory</Link>
+          {/* <Link to="/schools">School Directory</Link> */}
 
           <Link to="/school-registration">School Registration</Link>
 

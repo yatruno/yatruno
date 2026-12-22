@@ -227,6 +227,21 @@ const handleSubmit = (event) => {
                   <input id="city" name="city" className="sr-input" placeholder="Enter city" autoComplete="address-level2" required maxLength={100} />
                 </Field>
 
+                <Field label="Pincode" name="pincode">
+                  <input
+                    id="pincode"
+                    name="pincode"
+                    className="sr-input"
+                    type="text"
+                    placeholder="Enter 6-digit pincode"
+                    inputMode="numeric"
+                    pattern="[0-9]{6}"
+                    title="Enter a valid 6-digit Indian pincode"
+                    required
+                    maxLength={6}
+                  />
+                </Field>
+
                 <Field label="Official School E-mail" name="schoolEmail">
                   <input id="schoolEmail" name="schoolEmail" className="sr-input" type="email" placeholder="name@school.edu.in" autoComplete="email" required maxLength={160} />
                 </Field>
@@ -261,6 +276,19 @@ const handleSubmit = (event) => {
                     {DESIGNATIONS.map((item) => <option key={item} value={item}>{item}</option>)}
                   </select>
                 </Field>
+
+                <Field label="Coordinator Email Address" name="coordinatorEmail">
+                    <input
+                      id="coordinatorEmail"
+                      name="coordinatorEmail"
+                      className="sr-input"
+                      type="email"
+                      placeholder="Enter coordinator email address"
+                      autoComplete="email"
+                      required
+                      maxLength={160}
+                    />
+                  </Field>
 
                 {designation === 'Other' && (
                   <Field label="Please specify designation" name="designationOther">
